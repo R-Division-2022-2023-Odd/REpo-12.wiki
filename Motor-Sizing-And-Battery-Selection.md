@@ -4,7 +4,8 @@ Total mass= Upper cuboid + mechanism + rings
 
 1. Upper cuboid(Consisting of the mechanism)
    [Made up of Foam sheet]
-   Volume(1)= l*b*h
+   
+Volume(1)= l*b*h
          =25*20*30 cm^3
          =15000 cm^3
  
@@ -71,7 +72,8 @@ Stepper Motor:
 Standard mass=0.25kg
 
 3. Globe
-   *NEGLIGIBLE MASS*
+   
+*NEGLIGIBLE MASS*
 
   Rings(7)
   [Made up of thin metal]
