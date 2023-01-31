@@ -5,7 +5,7 @@ Total mass= Upper cuboid + mechanism + rings
 1. Upper cuboid(Consisting of the mechanism)
    [Made up of Foam sheet]
    
-Volume(1)= l*b*h
+Volume(1)= l x b x h
          =25*20*30 cm^3
          =15000 cm^3
  
