@@ -1,4 +1,4 @@
-**MOTOR SELECTION**
+******MOTOR SELECTION**
 
 Total mass= Upper cuboid + mechanism + rings
 
@@ -99,7 +99,7 @@ Standard mass=0.25kg
  TORQUE x SAFETY FACTOR(S.F)= 2.5kg-cm x 1.5= 3.75 kg-cm
 
 
- ACCORDING TO TORQUE calculated the suitable DC motor to be used is 60 rpm
+ ACCORDING TO TORQUE calculated the suitable DC motor to be used is **60 rpm**
 
 
  **POWER**= 2pie x N x TORQUE/60
