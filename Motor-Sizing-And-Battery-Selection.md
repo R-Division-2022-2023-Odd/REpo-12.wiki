@@ -119,6 +119,7 @@ Total Load Current= DC load current + stepper load current = (500+300)mA = 800mA
 Multiply it with a safety factor(which is 1.2 for our case)
 
 Therefore, Total current = 960mA
+
            Total current = 0.96mA
 
 Therefore, we will be using DC adapter of 2A,12V Configuration. 
