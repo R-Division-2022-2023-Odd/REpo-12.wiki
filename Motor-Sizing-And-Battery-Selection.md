@@ -109,8 +109,8 @@ Standard mass=0.25kg
 
 **BATTERY SIZING**
 
-STEPPER MOTOR used here has a Load Current of 500 milliamp
-DC MOTOR used here has a Load Current of 300 milliamp
+DC MOTOR1 used here has a Load Current of 500 milliamp
+DC MOTOR2 used here has a Load Current of 300 milliamp
 
 
 
